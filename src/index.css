@@ -1,6 +1,6 @@
 @import "tailwindcss";
-@custom-variant dark (&:where(.dark, .dark *));
 @import "katex/dist/katex.min.css";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @layer base {
   :root {
