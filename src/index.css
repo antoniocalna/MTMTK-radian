@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@import "katex/dist/katex.min.css";
+
+@layer base {
+  :root {
+    --theme-primary: #1c2b8c;
+    --theme-primary-rgb: 28, 43, 140;
+    --theme-accent-dark: #8da2fb;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #faf7f2;
+    color: #1c1917;
+  }
+
+  .dark body {
+    background-color: #0e1117;
+    color: #f3f0ea;
+  }
+}
+
+.font-brand {
+  font-family: 'Gatore', 'Gabarito', sans-serif;
+}
+
+.font-display {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.font-mono-math {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom accent styling for range sliders matching RGB(28,43,140) */
+input[type='range'].math-slider {
+  accent-color: #1c2b8c;
+}
+
+.dark input[type='range'].math-slider {
+  accent-color: #8da2fb;
+}
+
+/* KaTeX typography harmony with library aesthetic */
+.katex {
+  font-size: 1.06em;
+  color: inherit;
+}
+
+.katex-display {
+  margin: 0.45em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.15em 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

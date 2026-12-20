@@ -1,0 +1,6 @@
+{
+  "name": "La matemateca · Los radianes",
+  "description": "Actividad matemática interactiva sobre los radianes y el cambio de unidades entre grados sexagesimales y radianes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
